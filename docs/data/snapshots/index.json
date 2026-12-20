@@ -3,6 +3,12 @@
   "jira_url": "https://gcgfmobile.atlassian.net",
   "snapshots": [
     {
+      "date": "2026-12-20",
+      "count": 0,
+      "file": "2026-12-20.json",
+      "updated_at": "2026-12-20T03:39:56.002907"
+    },
+    {
       "date": "2026-12-19",
       "count": 0,
       "file": "2026-12-19.json",
